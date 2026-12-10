@@ -1,20 +1,20 @@
 {
-  "name": "boto3_dataclass_transcribe",
-  "package": "boto3_dataclass_transcribe",
-  "version": "1.0.0",
-  "title": "مكتبة boto3_dataclass_transcribe للغة APL",
-  "description": "مكتبة boto3_dataclass_transcribe للغة APL. كلمات عربية للغة APL تلف حزمة boto3_dataclass_transcribe.",
-  "entry": "boto3_dataclass_transcribe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boto3_dataclass_transcribe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boto3_dataclass_transcribe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_transcribe"
+ "name": "boto3_dataclass_transcribe",
+ "package": "boto3_dataclass_transcribe",
+ "version": "1.0.0",
+ "title": "مكتبة boto3_dataclass_transcribe للغة APL",
+ "description": "موديلات dataclass لخدمة transcribe في boto3 بأسماء عربية: استجابات فئات تحليل المكالمات وخصائصها.",
+ "entry": "boto3_dataclass_transcribe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boto3_dataclass_transcribe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boto3_dataclass_transcribe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_transcribe"
 }
